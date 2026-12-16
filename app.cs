@@ -2,8 +2,8 @@
 using System;
    class App {
        static int Subtract(int a, int b) {
-            return a - b;
-       }
+            return a - b /2;
+       
 
        static void Main() {
            Console.WriteLine("Калькулятор v2.0-FINAL");
